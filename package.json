@@ -8,7 +8,9 @@
     "bun": "bun main.ts",
     "bun-turbo": "bun main.ts -m 64 -B 1.5 -g 16384 -K auto -G 64 -r 100",
     "server": "node --experimental-sqlite --experimental-strip-types main.ts --server",
-    "decrypt": "node --experimental-strip-types decrypt.ts"
+    "decrypt": "node --experimental-strip-types decrypt.ts",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "engines": {
     "node": ">=22.6.0"
@@ -17,5 +19,8 @@
     "@noble/ed25519": "^2.3.0",
     "@noble/hashes": "^1.8.0",
     "sodium-native": "^4.3.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.95.0"
   }
 }
